@@ -43,11 +43,11 @@ public class ConfigurationFilter
     // default to true because that's the PF's default
     // use nosol if trying to avoid spam
 
-    public SearchAreaFlags SearchArea { get; set; } = 0;
+    public SearchAreaFlags SearchArea { get; set; } = ~SearchAreaFlags.None;
     public MirroredLootRuleFlags LootRule { get; set; } = ~MirroredLootRuleFlags.Normal;
-    public DutyFinderSettingsFlags DutyFinderSettings { get; set; } = DutyFinderSettingsFlags.None;
-    public ConditionFlags Conditions { get; set; } = 0;
-    public MirroredObjectiveFlags Objectives { get; set; } = MirroredObjectiveFlags.None;
+    public DutyFinderSettingsFlags DutyFinderSettings { get; set; } = ~DutyFinderSettingsFlags.None;
+    public ConditionFlags Conditions { get; set; } = ~ConditionFlags.None | ConditionFlags.None;
+    public MirroredObjectiveFlags Objectives { get; set; } = ~MirroredObjectiveFlags.None | MirroredObjectiveFlags.None;
 
     public bool AllowHugeItemLevel { get; set; } = true;
     public uint? MinItemLevel { get; set; }

@@ -53,8 +53,9 @@ public partial class MainWindow
 
         DrawSeparator();
 
-        filter[SearchAreaFlags.DataCenter] = DrawRestrictionEntry("Data Centre Parties", filter[SearchAreaFlags.DataCenter]);
-        filter[SearchAreaFlags.World] = DrawRestrictionEntry("World-Local Parties", filter[SearchAreaFlags.World]);
+        filter[SearchAreaFlags.DataCenter] = DrawRestrictionEntry("DC Parties", filter[SearchAreaFlags.DataCenter]);
+        filter[SearchAreaFlags.AllianceRaid] = DrawRestrictionEntry("Alliance Raid Parties", filter[SearchAreaFlags.AllianceRaid]);
+        filter[SearchAreaFlags.World] = DrawRestrictionEntry("Local Parties", filter[SearchAreaFlags.World]);
         filter[SearchAreaFlags.OnePlayerPerJob] = DrawRestrictionEntry("One Player Per Job", filter[SearchAreaFlags.OnePlayerPerJob]);
 
         if (Save)

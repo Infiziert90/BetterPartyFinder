@@ -87,7 +87,7 @@ public class Filter : IDisposable
         // make sure the listing doesn't contain any of the toggled off search areas
         if (((listing.SearchArea ^ filter.SearchArea) & ~filter.SearchArea) > 0)
         {
-            Plugin.Log.Verbose("early exit 5");
+            Plugin.Log.Verbose($"early exit 5\n{listing.SearchArea} - {filter.SearchArea}");
             return false;
         }
 
